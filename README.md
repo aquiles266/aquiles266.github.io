@@ -2,4 +2,4 @@
 
 Sitio bilingüe (español e inglés): https://aquiles266.github.io
 
-HTML, CSS y JavaScript, sin dependencias. Incluye una simulación de sincronización en tiempo real entre dos dispositivos.
+HTML, CSS y JavaScript, sin dependencias. Incluye una ilustración interactiva de las capas de una aplicación.
